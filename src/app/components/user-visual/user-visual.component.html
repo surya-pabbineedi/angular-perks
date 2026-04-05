@@ -1,0 +1,62 @@
+<div class="mat-typography">
+  <mat-tab-group mat-align-tabs="start">
+    <mat-tab label="Find your favorite git user">
+      <h3>
+        Below is an autocomplete control designed to assist with github user
+        searches.
+      </h3>
+      <div>
+        <header>
+          There were problems with the control that must be resolved:
+        </header>
+        <ul>
+          <li>
+            The search API is failing because the control sent too many queries.
+          </li>
+          <li>
+            API requests were sent with each keystroke. There should be at least
+            500 milliseconds delay.
+          </li>
+          <li>If a new request is made, the previous one must be cancelled.</li>
+          <li>
+            To make a request, the search string must be at least 2 characters
+            long.
+          </li>
+          <li>
+            This control should tell the parent when a user is selected, which
+            is not the case.
+          </li>
+        </ul>
+      </div>
+
+      <app-select-users></app-select-users
+    ></mat-tab>
+    <!-- <mat-tab label="User Info">
+      <h3>User detail form with validations:</h3>
+      <div>
+        <header>
+          There were issues with the control which needs to addressed:
+        </header>
+        <ul>
+          <li>Validations were not working</li>
+          <li>
+            name- required and should have a min length of 4 characters & max
+            length of 20 characters
+          </li>
+          <li>
+            username- required and should have a min length of 4 characters &
+            max length of 20 characters
+          </li>
+          <li>
+            custom validations - from group validate - name & user name should
+            not contain the word 'test'
+          </li>
+          <li>'Get User' button is supposed fill name & username</li>
+        </ul>
+      </div>
+
+      <app-add-edit-user></app-add-edit-user>
+    </mat-tab> -->
+    <!-- <mat-tab label="Bug 3">Content 3</mat-tab> -->
+  </mat-tab-group>
+</div>

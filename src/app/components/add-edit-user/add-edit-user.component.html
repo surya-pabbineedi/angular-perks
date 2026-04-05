@@ -1,0 +1,29 @@
+<div class="example-container">
+  <form [formGroup]="userFormGroup">
+    <mat-form-field hintLabel="Max 20 characters">
+      <mat-label>Name</mat-label>
+      <input formControlName="name" matInput maxlength="10" />
+    </mat-form-field>
+
+    <mat-form-field hintLabel="Max 20 characters">
+      <mat-label>Username</mat-label>
+      <input formControlName="username" matInput maxlength="10" />
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Hobbies</mat-label>
+      <input formControlName="hobbies" matInput />
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label>Address</mat-label>
+      <textarea formControlName="address" matInput></textarea>
+    </mat-form-field>
+  </form>
+  <div>
+    <button type="button" mat-button (click)="handleSave()">Save</button>
+    <button type="button" color="primary" mat-raised-button (click)="getUser()">
+      Get a dummy user to fill the form
+    </button>
+  </div>
+</div>
